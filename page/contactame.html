@@ -1,1 +1,63 @@
-<h1>¡Bienvenido al Escritorio! 🎉</h1>
+<h1>¡Bienvenido al Escritorio! 🎉</h1><!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contáctame | Arte en Madera</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+
+<header>
+  <a class="logo" href="../index.html"><img src="../img/logo.png" alt="Logo"><span>Arte en Madera</span></a>
+  <nav>
+    <a href="../index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contactame.html" class="nav-boton activo">Contáctame</a>
+  </nav>
+</header>
+
+
+<section class="titulo-pagina">
+  <h1>Contáctame</h1>
+  <p>Cuéntanos tu idea: qué producto te interesa, para qué espacio lo necesitas y cualquier detalle que quieras compartir.</p>
+</section>
+
+
+<section class="contenido">
+  <div class="indicaciones">
+    <h2>Puedes incluir en tu mensaje</h2>
+    <ul>
+      <li>El producto o diseño que te interesa.</li>
+      <li>El espacio donde lo imaginas.</li>
+      <li>Tus dudas o preguntas.</li>
+    </ul>
+  </div>
+
+
+  <form class="formulario" id="formulario">
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+
+    <label for="correo">Correo</label>
+    <input type="email" id="correo" placeholder="tucorreo@ejemplo.com" required>
+
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" placeholder="Escribe aquí tu mensaje" required></textarea>
+
+
+    <button class="boton" type="submit">Enviar</button>
+  </form>
+</section>
+
+
+<footer><p>© Arte en Madera · Muebles y diseños en madera</p></footer>
+
+
+<script src="../js/main.js"></script>
+</body>
+</html>
