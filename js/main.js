@@ -1,4 +1,3 @@
-
 // FORMULARIO DE CONTACTO
 
 document.getElementById("formulario").addEventListener("submit", function(event) {
